@@ -4,7 +4,7 @@
 * [About](http://one-eye.net/md/about-markdown-cms "About ↓markdown↓ CMS")
 * [Open Source License](http://one-eye.net/md/markdown-cms-license "↓markdown↓ CMS License")
 * [Installation](http://one-eye.net/md_cms/install-markdown-cms "↓markdown↓ CMS Installation")
-* [Web Pages in ↓markdown↓ CMS][(http://one-eye.net/md_cms/markdown-cms-page "Introduction to ↓markdown↓ CMS Page Creation")
+* [Web Pages in ↓markdown↓ CMS](http://one-eye.net/md_cms/markdown-cms-page "Introduction to ↓markdown↓ CMS Page Creation")
 
 ## Useful Articles
 
