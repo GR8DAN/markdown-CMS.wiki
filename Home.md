@@ -9,3 +9,4 @@
 ## Useful Articles
 
 * [Why is PHP mod_rewrite Not Working](http://one-eye.net/vps/mod_rewrite-not-working "Why mod_rewrite may not be working.")
+* [Convert HTML to Markdown](http://one-eye.net/md_cms/convert-html-to-markdown "Convert existing HTML to Markdown")
